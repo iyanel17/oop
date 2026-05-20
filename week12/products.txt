@@ -1,0 +1,4 @@
+Product: Laptop | Price: $999.99
+Product: Coffee Mug | Price: $12.5
+Product: Laptop | Price: $999.99
+Product: Coffee Mug | Price: $12.5
